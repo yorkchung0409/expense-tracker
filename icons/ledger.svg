@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">日常记账 · 记一笔</title>
+  <defs>
+    <linearGradient id="jade" x1="35" y1="0" x2="200" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19755C"/><stop offset="1" stop-color="#083F35"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#FFFDF0"/><stop offset="1" stop-color="#FFEECF"/>
+    </linearGradient>
+    <linearGradient id="apricot" x2="0.4" y2="1">
+      <stop stop-color="#FFAD61"/><stop offset="1" stop-color="#FF7345"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#jade)"/>
+  <g id="receipt" transform="rotate(-8 118 127)">
+    <path fill="#062E26" opacity=".28" transform="translate(-2 7)" d="M54 74Q54 48 80 48H156Q182 48 182 74V197Q182 207 173 202L150 189 123 205Q118 208 113 205L86 189 63 202Q54 207 54 197Z"/>
+    <path fill="url(#paper)" d="M54 74Q54 48 80 48H156Q182 48 182 74V197Q182 207 173 202L150 189 123 205Q118 208 113 205L86 189 63 202Q54 207 54 197Z"/>
+    <path d="M84 87H151M84 117H124" fill="none" stroke="#135844" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g id="add">
+    <circle cx="171" cy="166" r="47" fill="#0A473B"/>
+    <circle cx="171" cy="166" r="40" fill="url(#apricot)"/>
+    <path d="M152 166H190M171 147V185" fill="none" stroke="#FFFDEF" stroke-width="13" stroke-linecap="round"/>
+  </g>
+</svg>

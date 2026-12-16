@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSync": "2026-10-19T15:35:20.854Z",
+  "lastSync": "2026-12-16T17:19:21.138Z",
   "records": [
     {
       "id": "mtcvwemxcces7",
@@ -30556,6 +30556,1482 @@
       "date": "2026-10-19",
       "note": "",
       "createdAt": 1792424068068
+    },
+    {
+      "id": "mvgw29teapp4m",
+      "type": "expense",
+      "amount": 87,
+      "category": "food",
+      "date": "2026-10-20",
+      "note": "",
+      "createdAt": 1792513175090
+    },
+    {
+      "id": "mvgw2uw9qqmum",
+      "type": "expense",
+      "amount": 14,
+      "category": "transport",
+      "date": "2026-10-20",
+      "note": "",
+      "createdAt": 1792513202409
+    },
+    {
+      "id": "mvgw2zxwq44c6",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-10-20",
+      "note": "",
+      "createdAt": 1792513208948
+    },
+    {
+      "id": "mvgw3ykw0cvzo",
+      "type": "expense",
+      "amount": 214,
+      "category": "custom_mttxw3y2zdx8j",
+      "date": "2026-10-21",
+      "note": "",
+      "createdAt": 1792513253840
+    },
+    {
+      "id": "mvhpmlm79zk5r",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-10-21",
+      "note": "",
+      "createdAt": 1792562832367
+    },
+    {
+      "id": "mvhpmptqwtr5c",
+      "type": "income",
+      "amount": 158.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-21",
+      "note": "",
+      "createdAt": 1792562837822
+    },
+    {
+      "id": "mvjjjeqspve6p",
+      "type": "expense",
+      "amount": 29.6,
+      "category": "food",
+      "date": "2026-10-22",
+      "note": "",
+      "createdAt": 1792673538148
+    },
+    {
+      "id": "mvjjjgq1ffuqy",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-10-22",
+      "note": "",
+      "createdAt": 1792673540713
+    },
+    {
+      "id": "mvjjjjjtcqkrb",
+      "type": "expense",
+      "amount": 30,
+      "category": "food",
+      "date": "2026-10-22",
+      "note": "",
+      "createdAt": 1792673544377
+    },
+    {
+      "id": "mvjjjzcu7fraf",
+      "type": "income",
+      "amount": 95,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-22",
+      "note": "",
+      "createdAt": 1792673564862
+    },
+    {
+      "id": "mvkayp6ibgzbu",
+      "type": "expense",
+      "amount": 206,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-23",
+      "note": "",
+      "createdAt": 1792719601146
+    },
+    {
+      "id": "mvkaytnp1ncxb",
+      "type": "expense",
+      "amount": 19,
+      "category": "food",
+      "date": "2026-10-23",
+      "note": "",
+      "createdAt": 1792719606949
+    },
+    {
+      "id": "mvnsr4l74exkp",
+      "type": "expense",
+      "amount": 288,
+      "category": "food",
+      "date": "2026-10-25",
+      "note": "",
+      "createdAt": 1792930879483
+    },
+    {
+      "id": "mvnsr9yru9uce",
+      "type": "expense",
+      "amount": 7,
+      "category": "transport",
+      "date": "2026-10-25",
+      "note": "",
+      "createdAt": 1792930886451
+    },
+    {
+      "id": "mvpcwjbysuzim",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-10-26",
+      "note": "",
+      "createdAt": 1793025190366
+    },
+    {
+      "id": "mvpcwno8gr4nq",
+      "type": "expense",
+      "amount": 14,
+      "category": "food",
+      "date": "2026-10-26",
+      "note": "",
+      "createdAt": 1793025195992
+    },
+    {
+      "id": "mvpcwrg03s3uu",
+      "type": "expense",
+      "amount": 17,
+      "category": "transport",
+      "date": "2026-10-26",
+      "note": "",
+      "createdAt": 1793025200880
+    },
+    {
+      "id": "mvpcx1cypjal1",
+      "type": "income",
+      "amount": 260,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-26",
+      "note": "",
+      "createdAt": 1793025213730
+    },
+    {
+      "id": "mvpcxbgniexh0",
+      "type": "expense",
+      "amount": 45.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-26",
+      "note": "",
+      "createdAt": 1793025226823
+    },
+    {
+      "id": "mvrewpjx125hh",
+      "type": "expense",
+      "amount": 29.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-27",
+      "note": "",
+      "createdAt": 1793149490013
+    },
+    {
+      "id": "mvrewtmqhdesr",
+      "type": "income",
+      "amount": 6.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-28",
+      "note": "",
+      "createdAt": 1793149495298
+    },
+    {
+      "id": "mvrf0d7pejzee",
+      "type": "income",
+      "amount": 55,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-27",
+      "note": "",
+      "createdAt": 1793149660645
+    },
+    {
+      "id": "mvrf0xvr5oa6c",
+      "type": "income",
+      "amount": 17,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-28",
+      "note": "",
+      "createdAt": 1793149687431
+    },
+    {
+      "id": "mvrf1smgnk6y5",
+      "type": "expense",
+      "amount": 90,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-27",
+      "note": "",
+      "createdAt": 1793149727272
+    },
+    {
+      "id": "mvrf244w1wbhf",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-10-27",
+      "note": "",
+      "createdAt": 1793149742192
+    },
+    {
+      "id": "mvrf2cbcz3msw",
+      "type": "expense",
+      "amount": 33,
+      "category": "food",
+      "date": "2026-10-27",
+      "note": "",
+      "createdAt": 1793149752792
+    },
+    {
+      "id": "mvrkk63kmptw6",
+      "type": "expense",
+      "amount": 100,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-28",
+      "note": "",
+      "createdAt": 1793158982624
+    },
+    {
+      "id": "mvsv6jralvo41",
+      "type": "expense",
+      "amount": 80,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-28",
+      "note": "",
+      "createdAt": 1793237289094
+    },
+    {
+      "id": "mvsv6n0vhnggs",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "date": "2026-10-29",
+      "note": "",
+      "createdAt": 1793237293327
+    },
+    {
+      "id": "mvsv7y68g5p41",
+      "type": "expense",
+      "amount": 54,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-28",
+      "note": "",
+      "createdAt": 1793237354432
+    },
+    {
+      "id": "mvua42zno6cm6",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-10-30",
+      "note": "",
+      "createdAt": 1793322834467
+    },
+    {
+      "id": "mvua49o2fppk2",
+      "type": "income",
+      "amount": 17,
+      "category": "gift",
+      "date": "2026-10-30",
+      "note": "",
+      "createdAt": 1793322843122
+    },
+    {
+      "id": "mvua4dfy04l7z",
+      "type": "expense",
+      "amount": 4.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-10-30",
+      "note": "",
+      "createdAt": 1793322848014
+    },
+    {
+      "id": "mvua81o1kj69a",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "date": "2026-10-30",
+      "note": "",
+      "createdAt": 1793323019377
+    },
+    {
+      "id": "mvwmibewqprou",
+      "type": "expense",
+      "amount": 197,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-01",
+      "note": "",
+      "createdAt": 1793464586313
+    },
+    {
+      "id": "mvwmip8dz3cra",
+      "type": "income",
+      "amount": 37.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-10-31",
+      "note": "",
+      "createdAt": 1793464604221
+    },
+    {
+      "id": "mvwmrza06diy7",
+      "type": "expense",
+      "amount": 100,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-01",
+      "note": "",
+      "createdAt": 1793465037144
+    },
+    {
+      "id": "mvyl3ptpqo7lb",
+      "type": "expense",
+      "amount": 76,
+      "category": "food",
+      "date": "2026-11-02",
+      "note": "",
+      "createdAt": 1793583157885
+    },
+    {
+      "id": "mw332m9iibe4l",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-04",
+      "note": "",
+      "createdAt": 1793855204406
+    },
+    {
+      "id": "mw332pp1d875w",
+      "type": "expense",
+      "amount": 14,
+      "category": "food",
+      "date": "2026-11-04",
+      "note": "",
+      "createdAt": 1793855208853
+    },
+    {
+      "id": "mw332vs1wxfi3",
+      "type": "expense",
+      "amount": 38.5,
+      "category": "food",
+      "date": "2026-11-05",
+      "note": "",
+      "createdAt": 1793855216737
+    },
+    {
+      "id": "mw3tfrklw41p4",
+      "type": "expense",
+      "amount": 44,
+      "category": "shopping",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793899487829
+    },
+    {
+      "id": "mw3tg54wfi9ks",
+      "type": "income",
+      "amount": 253,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793899505408
+    },
+    {
+      "id": "mw4woror1l191",
+      "type": "expense",
+      "amount": 56,
+      "category": "custom_mttxw3y2zdx8j",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793965412907
+    },
+    {
+      "id": "mw4wozji63ozf",
+      "type": "expense",
+      "amount": 7.4,
+      "category": "food",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793965423086
+    },
+    {
+      "id": "mw4wp2ii6a7j6",
+      "type": "expense",
+      "amount": 20,
+      "category": "transport",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793965426938
+    },
+    {
+      "id": "mw4wp6eoakl86",
+      "type": "expense",
+      "amount": 32,
+      "category": "food",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793965431984
+    },
+    {
+      "id": "mw548uzxv8hv7",
+      "type": "income",
+      "amount": 591.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-06",
+      "note": "",
+      "createdAt": 1793978107629
+    },
+    {
+      "id": "mw5srym99rcdm",
+      "type": "expense",
+      "amount": 223.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794019309569
+    },
+    {
+      "id": "mw5ssgmasxz8r",
+      "type": "expense",
+      "amount": 60,
+      "category": "other",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794019332898
+    },
+    {
+      "id": "mw5ssnl6jo9g0",
+      "type": "expense",
+      "amount": 11,
+      "category": "food",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794019341930
+    },
+    {
+      "id": "mw5thd8u6bggj",
+      "type": "expense",
+      "amount": 18.8,
+      "category": "transport",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794020494926
+    },
+    {
+      "id": "mw64m3474lepu",
+      "type": "expense",
+      "amount": 107,
+      "category": "food",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794039190855
+    },
+    {
+      "id": "mw6hs76g26yi7",
+      "type": "expense",
+      "amount": 38.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794061311064
+    },
+    {
+      "id": "mw6hsb2uu1cb3",
+      "type": "expense",
+      "amount": 9.9,
+      "category": "food",
+      "date": "2026-11-07",
+      "note": "",
+      "createdAt": 1794061316118
+    },
+    {
+      "id": "mw7czbxduhylq",
+      "type": "income",
+      "amount": 174.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-08",
+      "note": "",
+      "createdAt": 1794113711905
+    },
+    {
+      "id": "mw7czgzmcgk1g",
+      "type": "expense",
+      "amount": 40,
+      "category": "transport",
+      "date": "2026-11-08",
+      "note": "",
+      "createdAt": 1794113718466
+    },
+    {
+      "id": "mwa61r932in7o",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-09",
+      "note": "",
+      "createdAt": 1794283466295
+    },
+    {
+      "id": "mwa61va7u2unz",
+      "type": "expense",
+      "amount": 14,
+      "category": "food",
+      "date": "2026-11-09",
+      "note": "",
+      "createdAt": 1794283471519
+    },
+    {
+      "id": "mwbkpflcry0ia",
+      "type": "expense",
+      "amount": 27,
+      "category": "food",
+      "date": "2026-11-10",
+      "note": "",
+      "createdAt": 1794368551728
+    },
+    {
+      "id": "mwbkplqyxauin",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-11-10",
+      "note": "",
+      "createdAt": 1794368559706
+    },
+    {
+      "id": "mwbkqqsw8xfis",
+      "type": "expense",
+      "amount": 15,
+      "category": "food",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794368612912
+    },
+    {
+      "id": "mwbkqtilin6mv",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794368616429
+    },
+    {
+      "id": "mwbkqy9rhwx89",
+      "type": "expense",
+      "amount": 23,
+      "category": "food",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794368622591
+    },
+    {
+      "id": "mwbkr6ifzyciq",
+      "type": "income",
+      "amount": 53.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-10",
+      "note": "",
+      "createdAt": 1794368633271
+    },
+    {
+      "id": "mwbr06le5zjnl",
+      "type": "expense",
+      "amount": 211.98,
+      "category": "custom_mugec9ow7l6n8",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794379130978
+    },
+    {
+      "id": "mwbr1copm67a7",
+      "type": "expense",
+      "amount": 37.88,
+      "category": "custom_mwbr18bzrniy6",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794379185529
+    },
+    {
+      "id": "mwbr1im3ufi9l",
+      "type": "expense",
+      "amount": 18,
+      "category": "food",
+      "date": "2026-11-11",
+      "note": "",
+      "createdAt": 1794379193211
+    },
+    {
+      "id": "mwbra1tu5z2q7",
+      "type": "expense",
+      "amount": 504,
+      "category": "housing",
+      "date": "2026-11-11",
+      "note": "物业费",
+      "createdAt": 1794379591362
+    },
+    {
+      "id": "mwbxdx35u3qr8",
+      "type": "income",
+      "amount": 2500,
+      "category": "custom_mtjz3prdmuc8j",
+      "date": "2026-10-20",
+      "note": "",
+      "createdAt": 1794389849537
+    },
+    {
+      "id": "mwd2e3nhv96t5",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-11-12",
+      "note": "",
+      "createdAt": 1794458722301
+    },
+    {
+      "id": "mwd2e7zffhdri",
+      "type": "expense",
+      "amount": 14,
+      "category": "food",
+      "date": "2026-11-12",
+      "note": "",
+      "createdAt": 1794458727915
+    },
+    {
+      "id": "mwd2eaj0clzse",
+      "type": "expense",
+      "amount": 17,
+      "category": "food",
+      "date": "2026-11-12",
+      "note": "",
+      "createdAt": 1794458731212
+    },
+    {
+      "id": "mwdg1b5w2fqd0",
+      "type": "expense",
+      "amount": 34.38,
+      "category": "food",
+      "date": "2026-11-12",
+      "note": "",
+      "createdAt": 1794481640132
+    },
+    {
+      "id": "mwdg1fdbnt9o3",
+      "type": "expense",
+      "amount": 115,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-12",
+      "note": "",
+      "createdAt": 1794481645583
+    },
+    {
+      "id": "mwet6l7hxotjs",
+      "type": "income",
+      "amount": 12199,
+      "category": "salary",
+      "date": "2026-11-13",
+      "note": "",
+      "createdAt": 1794564187613
+    },
+    {
+      "id": "mwet6sxooqlxa",
+      "type": "expense",
+      "amount": 21,
+      "category": "food",
+      "date": "2026-11-13",
+      "note": "",
+      "createdAt": 1794564197628
+    },
+    {
+      "id": "mwhectvctm9w9",
+      "type": "expense",
+      "amount": 40,
+      "category": "food",
+      "date": "2026-11-15",
+      "note": "",
+      "createdAt": 1794720683064
+    },
+    {
+      "id": "mwhed2aipon17",
+      "type": "expense",
+      "amount": 26,
+      "category": "food",
+      "date": "2026-11-14",
+      "note": "",
+      "createdAt": 1794720693978
+    },
+    {
+      "id": "mwhedaw22yks4",
+      "type": "expense",
+      "amount": 16000,
+      "category": "housing",
+      "date": "2026-11-15",
+      "note": "房贷",
+      "createdAt": 1794720705122
+    },
+    {
+      "id": "mwho444mz7omv",
+      "type": "expense",
+      "amount": 63,
+      "category": "food",
+      "date": "2026-11-15",
+      "note": "",
+      "createdAt": 1794737072614
+    },
+    {
+      "id": "mwixokush7pr4",
+      "type": "expense",
+      "amount": 21,
+      "category": "food",
+      "date": "2026-11-16",
+      "note": "",
+      "createdAt": 1794813610132
+    },
+    {
+      "id": "mwjgftkoepl8h",
+      "type": "expense",
+      "amount": 42,
+      "category": "food",
+      "date": "2026-11-17",
+      "note": "",
+      "createdAt": 1794845114232
+    },
+    {
+      "id": "mwjgfybzurrfa",
+      "type": "expense",
+      "amount": 83,
+      "category": "shopping",
+      "date": "2026-11-17",
+      "note": "",
+      "createdAt": 1794845120399
+    },
+    {
+      "id": "mwkfdg7ay5jn1",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-17",
+      "note": "",
+      "createdAt": 1794903790150
+    },
+    {
+      "id": "mwkfdphfu7ub4",
+      "type": "expense",
+      "amount": 41,
+      "category": "food",
+      "date": "2026-11-17",
+      "note": "",
+      "createdAt": 1794903802179
+    },
+    {
+      "id": "mwm0dvv15snaw",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "date": "2026-11-18",
+      "note": "",
+      "createdAt": 1794999548557
+    },
+    {
+      "id": "mwm0dy1tf3cjb",
+      "type": "expense",
+      "amount": 30,
+      "category": "food",
+      "date": "2026-11-18",
+      "note": "",
+      "createdAt": 1794999551394
+    },
+    {
+      "id": "mwmzp995hxjv4",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-19",
+      "note": "",
+      "createdAt": 1795058865689
+    },
+    {
+      "id": "mwmzpb5kdzy8y",
+      "type": "expense",
+      "amount": 14,
+      "category": "food",
+      "date": "2026-11-19",
+      "note": "",
+      "createdAt": 1795058868152
+    },
+    {
+      "id": "mwmzpiyegt780",
+      "type": "income",
+      "amount": 160.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-18",
+      "note": "",
+      "createdAt": 1795058878262
+    },
+    {
+      "id": "mwmzq9uce80l6",
+      "type": "expense",
+      "amount": 165.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-18",
+      "note": "",
+      "createdAt": 1795058913108
+    },
+    {
+      "id": "mwoeb14twpnbe",
+      "type": "expense",
+      "amount": 26,
+      "category": "food",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795143862398
+    },
+    {
+      "id": "mwoebaetzsg7k",
+      "type": "income",
+      "amount": 63.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795143874421
+    },
+    {
+      "id": "mwoebfkz1cfpq",
+      "type": "expense",
+      "amount": 14.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795143881123
+    },
+    {
+      "id": "mwoebhhc1d2uy",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795143883584
+    },
+    {
+      "id": "mwovkmqkn4sql",
+      "type": "expense",
+      "amount": 22,
+      "category": "food",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795172863773
+    },
+    {
+      "id": "mwovkqw2rykmp",
+      "type": "expense",
+      "amount": 17,
+      "category": "food",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795172869154
+    },
+    {
+      "id": "mwovkuajznu62",
+      "type": "income",
+      "amount": 82,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795172873563
+    },
+    {
+      "id": "mwpqfepczaktw",
+      "type": "expense",
+      "amount": 39,
+      "category": "food",
+      "date": "2026-11-21",
+      "note": "",
+      "createdAt": 1795224688176
+    },
+    {
+      "id": "mwpqfj1373rc2",
+      "type": "expense",
+      "amount": 29.5,
+      "category": "food",
+      "date": "2026-11-21",
+      "note": "",
+      "createdAt": 1795224693783
+    },
+    {
+      "id": "mwrb92sc3vov0",
+      "type": "expense",
+      "amount": 69.5,
+      "category": "food",
+      "date": "2026-11-21",
+      "note": "",
+      "createdAt": 1795320130908
+    },
+    {
+      "id": "mwskyxw83g2i9",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795396920344
+    },
+    {
+      "id": "mwskz6lx18zm2",
+      "type": "expense",
+      "amount": 20,
+      "category": "transport",
+      "date": "2026-11-22",
+      "note": "",
+      "createdAt": 1795396931637
+    },
+    {
+      "id": "mwu24meq1ixwv",
+      "type": "expense",
+      "amount": 89.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795486205042
+    },
+    {
+      "id": "mwu24xvrdlp82",
+      "type": "income",
+      "amount": 13.5,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795486219911
+    },
+    {
+      "id": "mwu253gff6k97",
+      "type": "expense",
+      "amount": 55,
+      "category": "food",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795486227135
+    },
+    {
+      "id": "mwu5b5n8i7nvc",
+      "type": "income",
+      "amount": 2500,
+      "category": "custom_mtjz3prdmuc8j",
+      "date": "2026-11-20",
+      "note": "",
+      "createdAt": 1795491548756
+    },
+    {
+      "id": "mwvoaomnl9ujm",
+      "type": "expense",
+      "amount": 21,
+      "category": "food",
+      "date": "2026-11-24",
+      "note": "",
+      "createdAt": 1795583905583
+    },
+    {
+      "id": "mwvoavv7o3drc",
+      "type": "expense",
+      "amount": 1314,
+      "category": "custom_mttxw3y2zdx8j",
+      "date": "2026-11-24",
+      "note": "",
+      "createdAt": 1795583914963
+    },
+    {
+      "id": "mwvober0up7v2",
+      "type": "income",
+      "amount": 93,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-11-24",
+      "note": "",
+      "createdAt": 1795583939436
+    },
+    {
+      "id": "mwz08n6xkncqv",
+      "type": "expense",
+      "amount": 175.5,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-11-26",
+      "note": "",
+      "createdAt": 1795785364329
+    },
+    {
+      "id": "mwz0aljpfktjb",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-11-25",
+      "note": "",
+      "createdAt": 1795785455509
+    },
+    {
+      "id": "mwz0awc7d34iv",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "date": "2026-11-25",
+      "note": "",
+      "createdAt": 1795785469495
+    },
+    {
+      "id": "mwz0bal9nbwez",
+      "type": "expense",
+      "amount": 17,
+      "category": "food",
+      "date": "2026-11-26",
+      "note": "",
+      "createdAt": 1795785487965
+    },
+    {
+      "id": "mwz0bih48whf5",
+      "type": "expense",
+      "amount": 5.5,
+      "category": "food",
+      "date": "2026-11-26",
+      "note": "",
+      "createdAt": 1795785498184
+    },
+    {
+      "id": "mwz0bnxb9y998",
+      "type": "expense",
+      "amount": 6.9,
+      "category": "food",
+      "date": "2026-11-27",
+      "note": "",
+      "createdAt": 1795785505247
+    },
+    {
+      "id": "mwz0bsw1ml92e",
+      "type": "expense",
+      "amount": 26,
+      "category": "food",
+      "date": "2026-11-27",
+      "note": "",
+      "createdAt": 1795785511681
+    },
+    {
+      "id": "mwz0gb0ib5voh",
+      "type": "expense",
+      "amount": 42.6,
+      "category": "food",
+      "date": "2026-11-26",
+      "note": "",
+      "createdAt": 1795785721794
+    },
+    {
+      "id": "mwz0h2471uohp",
+      "type": "expense",
+      "amount": 25.9,
+      "category": "food",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795785756921
+    },
+    {
+      "id": "mwz0hp7d3hn93",
+      "type": "expense",
+      "amount": 16,
+      "category": "food",
+      "date": "2026-11-23",
+      "note": "",
+      "createdAt": 1795785786841
+    },
+    {
+      "id": "mwz0i7ki9plbf",
+      "type": "expense",
+      "amount": 30.96,
+      "category": "food",
+      "date": "2026-11-22",
+      "note": "",
+      "createdAt": 1795785810643
+    },
+    {
+      "id": "mx1isxo2608by",
+      "type": "expense",
+      "amount": 19,
+      "category": "food",
+      "date": "2026-11-29",
+      "note": "",
+      "createdAt": 1795937476466
+    },
+    {
+      "id": "mx1it1dg2cjgi",
+      "type": "expense",
+      "amount": 50,
+      "category": "transport",
+      "date": "2026-11-29",
+      "note": "",
+      "createdAt": 1795937481268
+    },
+    {
+      "id": "mx32bc5rev8dd",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-11-30",
+      "note": "",
+      "createdAt": 1796030713935
+    },
+    {
+      "id": "mx32bfonth030",
+      "type": "expense",
+      "amount": 29,
+      "category": "food",
+      "date": "2026-11-30",
+      "note": "",
+      "createdAt": 1796030718503
+    },
+    {
+      "id": "mx5uf26xcrzjw",
+      "type": "expense",
+      "amount": 20,
+      "category": "food",
+      "date": "2026-12-02",
+      "note": "",
+      "createdAt": 1796198849241
+    },
+    {
+      "id": "mx5ufdvg4c53o",
+      "type": "expense",
+      "amount": 53,
+      "category": "food",
+      "date": "2026-12-01",
+      "note": "",
+      "createdAt": 1796198864380
+    },
+    {
+      "id": "mx62t5cqvq9jf",
+      "type": "income",
+      "amount": 400,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-12-02",
+      "note": "",
+      "createdAt": 1796212943450
+    },
+    {
+      "id": "mx635v3cfhicf",
+      "type": "expense",
+      "amount": 38.2,
+      "category": "food",
+      "date": "2026-12-02",
+      "note": "",
+      "createdAt": 1796213536681
+    },
+    {
+      "id": "mx7p9alge21zo",
+      "type": "expense",
+      "amount": 20,
+      "category": "food",
+      "date": "2026-12-03",
+      "note": "",
+      "createdAt": 1796311114468
+    },
+    {
+      "id": "mx7ta5x0kmo3x",
+      "type": "income",
+      "amount": 122,
+      "category": "custom_mtcvwu8vz8t7c",
+      "date": "2026-12-04",
+      "note": "",
+      "createdAt": 1796317873524
+    },
+    {
+      "id": "mx8mp9v1d5tx6",
+      "type": "expense",
+      "amount": 49,
+      "category": "food",
+      "date": "2026-12-04",
+      "note": "",
+      "createdAt": 1796367287341
+    },
+    {
+      "id": "mx8yaig922hzh",
+      "type": "expense",
+      "amount": 94,
+      "category": "food",
+      "date": "2026-12-04",
+      "note": "",
+      "createdAt": 1796386754025
+    },
+    {
+      "id": "mx8yfvi7moyws",
+      "type": "expense",
+      "amount": 142.2,
+      "category": "food",
+      "date": "2026-12-04",
+      "note": "",
+      "createdAt": 1796387004223
+    },
+    {
+      "id": "mx9asm8gya5tk",
+      "type": "expense",
+      "amount": 100,
+      "category": "shopping",
+      "date": "2026-12-05",
+      "note": "",
+      "createdAt": 1796407754128
+    },
+    {
+      "id": "mx9asq371ok9s",
+      "type": "expense",
+      "amount": 170,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-12-05",
+      "note": "",
+      "createdAt": 1796407759123
+    },
+    {
+      "id": "mxb7wil1v0jcf",
+      "type": "expense",
+      "amount": 79.6,
+      "category": "food",
+      "date": "2026-12-05",
+      "note": "",
+      "createdAt": 1796523829526
+    },
+    {
+      "id": "mxb7wm5922i51",
+      "type": "expense",
+      "amount": 6,
+      "category": "food",
+      "date": "2026-12-06",
+      "note": "",
+      "createdAt": 1796523834141
+    },
+    {
+      "id": "mxbs4df707xsd",
+      "type": "expense",
+      "amount": 120,
+      "category": "food",
+      "date": "2026-12-06",
+      "note": "",
+      "createdAt": 1796557788403
+    },
+    {
+      "id": "mxhl26nl907wb",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-12-10",
+      "note": "",
+      "createdAt": 1796908726065
+    },
+    {
+      "id": "mxhl28swim7k4",
+      "type": "expense",
+      "amount": 20,
+      "category": "food",
+      "date": "2026-12-10",
+      "note": "",
+      "createdAt": 1796908728848
+    },
+    {
+      "id": "mxhl2bbd6v0q9",
+      "type": "expense",
+      "amount": 7.5,
+      "category": "food",
+      "date": "2026-12-10",
+      "note": "",
+      "createdAt": 1796908732105
+    },
+    {
+      "id": "mxhl2m2ip8qlx",
+      "type": "expense",
+      "amount": 28.5,
+      "category": "food",
+      "date": "2026-12-09",
+      "note": "",
+      "createdAt": 1796908746042
+    },
+    {
+      "id": "mxhl2q6cfqqaj",
+      "type": "expense",
+      "amount": 33,
+      "category": "food",
+      "date": "2026-12-09",
+      "note": "",
+      "createdAt": 1796908751364
+    },
+    {
+      "id": "mxhl3o4sri425",
+      "type": "expense",
+      "amount": 32,
+      "category": "custom_mtd9myf863hth",
+      "date": "2026-12-07",
+      "note": "",
+      "createdAt": 1796908795372
+    },
+    {
+      "id": "mxhl40l7mbp2t",
+      "type": "expense",
+      "amount": 35,
+      "category": "custom_mttxw3y2zdx8j",
+      "date": "2026-12-07",
+      "note": "",
+      "createdAt": 1796908811515
+    },
+    {
+      "id": "mxhl4u3p8t5lo",
+      "type": "expense",
+      "amount": 15.4,
+      "category": "food",
+      "date": "2026-12-08",
+      "note": "",
+      "createdAt": 1796908849765
+    },
+    {
+      "id": "mxhl50hdhjya6",
+      "type": "expense",
+      "amount": 17.8,
+      "category": "food",
+      "date": "2026-12-08",
+      "note": "",
+      "createdAt": 1796908858033
+    },
+    {
+      "id": "mxhl59wswmb7k",
+      "type": "expense",
+      "amount": 17,
+      "category": "food",
+      "date": "2026-12-08",
+      "note": "",
+      "createdAt": 1796908870252
+    },
+    {
+      "id": "mxhl5dp55vpbr",
+      "type": "expense",
+      "amount": 7,
+      "category": "food",
+      "date": "2026-12-07",
+      "note": "",
+      "createdAt": 1796908875161
+    },
+    {
+      "id": "mxhl5zgdeqlsa",
+      "type": "expense",
+      "amount": 160.58,
+      "category": "custom_mugec9ow7l6n8",
+      "date": "2026-12-10",
+      "note": "",
+      "createdAt": 1796908903357
+    },
+    {
+      "id": "mxhl75a3r3ksi",
+      "type": "expense",
+      "amount": 263.39,
+      "category": "housing",
+      "date": "2026-12-10",
+      "note": "物业费",
+      "createdAt": 1796908957563
+    },
+    {
+      "id": "mxhl924we9kl8",
+      "type": "expense",
+      "amount": 492,
+      "category": "custom_mugx18knrehmu",
+      "date": "2026-12-10",
+      "note": "",
+      "createdAt": 1796909046800
+    },
+    {
+      "id": "mxj1bs0r39qyx",
+      "type": "expense",
+      "amount": 27.8,
+      "category": "food",
+      "date": "2026-12-11",
+      "note": "",
+      "createdAt": 1796996513692
+    },
+    {
+      "id": "mxj1c0bjipyi6",
+      "type": "expense",
+      "amount": 20,
+      "category": "transport",
+      "date": "2026-12-11",
+      "note": "",
+      "createdAt": 1796996524447
+    },
+    {
+      "id": "mxlpjob9o13qb",
+      "type": "expense",
+      "amount": 91.8,
+      "category": "food",
+      "date": "2026-12-13",
+      "note": "",
+      "createdAt": 1797158125269
+    },
+    {
+      "id": "mxlwqcxtodjcu",
+      "type": "expense",
+      "amount": 96,
+      "category": "food",
+      "date": "2026-12-13",
+      "note": "",
+      "createdAt": 1797170194433
+    },
+    {
+      "id": "mxn1chwj1a8ou",
+      "type": "expense",
+      "amount": 3.5,
+      "category": "food",
+      "date": "2026-12-14",
+      "note": "",
+      "createdAt": 1797238411939
+    },
+    {
+      "id": "mxo11zvtdnuvy",
+      "type": "expense",
+      "amount": 16559,
+      "category": "housing",
+      "date": "2026-12-15",
+      "note": "",
+      "createdAt": 1797298388201
+    },
+    {
+      "id": "mxo2djzewrcrv",
+      "type": "expense",
+      "amount": 39.5,
+      "category": "food",
+      "date": "2026-12-14",
+      "note": "",
+      "createdAt": 1797300607082
+    },
+    {
+      "id": "mxoft0my4i4hz",
+      "type": "income",
+      "amount": 12202,
+      "category": "salary",
+      "date": "2026-12-15",
+      "note": "",
+      "createdAt": 1797323163515
+    },
+    {
+      "id": "mxpzmua17ho8z",
+      "type": "expense",
+      "amount": 46.9,
+      "category": "food",
+      "date": "2026-12-16",
+      "note": "",
+      "createdAt": 1797416933833
+    },
+    {
+      "id": "mxpzmyspxdrd7",
+      "type": "expense",
+      "amount": 17.6,
+      "category": "transport",
+      "date": "2026-12-16",
+      "note": "",
+      "createdAt": 1797416939689
     }
   ],
   "expenseCats": [
@@ -30648,6 +32124,13 @@
       "name": "水费",
       "color": "#457B9D",
       "icon": "droplet",
+      "custom": true
+    },
+    {
+      "id": "custom_mwbr18bzrniy6",
+      "name": "煤气",
+      "color": "#52B788",
+      "icon": "coin",
       "custom": true
     }
   ],

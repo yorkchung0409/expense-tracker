@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSync": "2026-12-16T17:19:21.138Z",
+  "lastSync": "2026-12-17T09:26:02.809Z",
   "records": [
     {
       "id": "mtcvwemxcces7",
@@ -32032,6 +32032,33 @@
       "date": "2026-12-16",
       "note": "",
       "createdAt": 1797416939689
+    },
+    {
+      "type": "expense",
+      "category": "food",
+      "amount": 29,
+      "date": "2026-12-16",
+      "note": "",
+      "id": "mxqeqdnkoo2z2",
+      "createdAt": 1797442293152
+    },
+    {
+      "type": "expense",
+      "category": "food",
+      "amount": 3.5,
+      "date": "2026-12-17",
+      "note": "",
+      "id": "mxrctmakr2cf7",
+      "createdAt": 1797499551260
+    },
+    {
+      "type": "expense",
+      "category": "food",
+      "amount": 7.5,
+      "date": "2026-12-17",
+      "note": "",
+      "id": "mxrctp937x1z5",
+      "createdAt": 1797499555095
     }
   ],
   "expenseCats": [
